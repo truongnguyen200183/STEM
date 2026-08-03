@@ -1,16 +1,19 @@
-# This is a sample Python script.
+dieu_khien = True
 
-# Press Shift+F10 to execute it or replace it with your code.
-# Press Double Shift to search everywhere for classes, files, tool windows, actions, and settings.
+danh_sach_hoc_sinh = []
 
+while dieu_khien == True:
+    hoc_sinh = {}
 
-def print_hi(name):
-    # Use a breakpoint in the code line below to debug your script.
-    print(f'Hi, {name}')  # Press Ctrl+F8 to toggle the breakpoint.
+    hoc_sinh["ten"] = input("Nhap ten hoc sinh: ")
+    hoc_sinh["tuoi"] = int(input("Nhap tuoi hoc sinh: "))
+    hoc_sinh["lop"] = input("Nhap lop hoc sinh: ")
 
+    danh_sach_hoc_sinh.append(hoc_sinh)
 
-# Press the green button in the gutter to run the script.
-if __name__ == '__main__':
-    print_hi('PyCharm')
+    tiep_tuc = input("Ban co tiep tuc nhap nua hay khong (y/n)?: ")
 
-# See PyCharm help at https://www.jetbrains.com/help/pycharm/
+    if tiep_tuc == "n":
+        dieu_khien = False
+
+print(danh_sach_hoc_sinh)
