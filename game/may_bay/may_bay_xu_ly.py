@@ -3,6 +3,7 @@ import  pygame
 import  random
 import may_bay_cau_hinh as cau_hinh
 
+#   may_bay = xu_ly.tao_nhan_vat("hinh_anh/may_bay.png", { "width":64, "height": 64 }, 45 )
 def tao_nhan_vat(hinh_anh, kich_thuoc, goc):
     nhan_vat = pygame.image.load(hinh_anh)
     nhan_vat = pygame.transform.scale(nhan_vat, (kich_thuoc["width"], kich_thuoc["height"]))
@@ -50,7 +51,7 @@ def tao_ngoi_sao():
     }
 
 def dieu_khien_ngoi_sao(ngoi_sao, toc_do):
-    ngoi_sao["x"] = ngoi_sao["x"] + toc_do["ngang"]
+    #ngoi_sao["x"] = ngoi_sao["x"] + toc_do["ngang"]
     ngoi_sao["y"] = ngoi_sao["y"] + toc_do["doc"]
 
     if ngoi_sao["x"] < 0 or ngoi_sao["x"] > cau_hinh.SCREEN_WIDTH or ngoi_sao["y"] > cau_hinh.SCREEN_HEIGHT:
@@ -58,7 +59,7 @@ def dieu_khien_ngoi_sao(ngoi_sao, toc_do):
         ngoi_sao["y"] = random.randint(-cau_hinh.SCREEN_HEIGHT, cau_hinh.SCREEN_HEIGHT)
 
 def tao_vien_dan():
-    vien_dan = tao_nhan_vat("rocket-1.png", { "width": 32, "height": 32} , 0)
+    vien_dan = tao_nhan_vat("hinh_anh/rocket-1.png", { "width": 32, "height": 32} , 0)
     vien_dan["toc_do"] = 20
 
     return  vien_dan
@@ -74,7 +75,7 @@ def tao_ufo():
     size = random.randint(12, 36)
     kich_thuoc = { "width": size, "height": size }
 
-    ufo = tao_nhan_vat(str(hinh_anh) + ".png", kich_thuoc, 0)
+    ufo = tao_nhan_vat("hinh_anh/" + str(hinh_anh) + ".png", kich_thuoc, 0)
 
     ufo["rect"].x = random.randint(0, cau_hinh.SCREEN_WIDTH)
     ufo["rect"].y = -100
@@ -104,7 +105,7 @@ def kiem_tra_ufo(ufo, danh_sach_vien_dan):
             return
 
 def tao_fire():
-    hinh_anh = "fire.png"
+    hinh_anh = "hinh_anh/fire.png"
     size = random.randint(12, 36)
     kich_thuoc = { "width": size, "height": size }
 
@@ -115,7 +116,7 @@ def tao_fire():
     return fire
 
 def tao_ufo_vien_dan():
-    vien_dan = tao_nhan_vat("rocket-fire.png", {"width": 24, "height": 24}, 0)
+    vien_dan = tao_nhan_vat("hinh_anh/rocket-fire.png", {"width": 24, "height": 24}, 0)
     vien_dan["toc_do"] = 5
 
     return vien_dan

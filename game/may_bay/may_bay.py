@@ -11,14 +11,14 @@ pygame.mixer.init()
 screen = pygame.display.set_mode((cau_hinh.SCREEN_WIDTH, cau_hinh.SCREEN_HEIGHT))
 pygame.display.set_caption(cau_hinh.TITLE)
 
-boom_sound = pygame.mixer.Sound("boom.mp3")
-bg_sound = pygame.mixer.Sound("bg.wav")
+boom_sound = pygame.mixer.Sound("am_thanh/boom.mp3")
+bg_sound = pygame.mixer.Sound("am_thanh/bg.wav")
 font = pygame.font.Font(None, 36)
 
 #   ----------------May bay----------------
 
 mau = 100
-may_bay = xu_ly.tao_nhan_vat("may_bay.png", { "width":64, "height": 64 }, 45 )
+may_bay = xu_ly.tao_nhan_vat("hinh_anh/may_bay.png", { "width":64, "height": 64 }, 45 )
 may_bay["rect"].center = (cau_hinh.SCREEN_WIDTH / 2, cau_hinh.SCREEN_HEIGHT - 100)
 
 #   ----------------Ngoi sao----------------
@@ -156,7 +156,7 @@ while running == True:
                 if ufo_vien_dan["rect"].colliderect(may_bay["rect"]):
                     mau = mau - 1
 
-                    fire = xu_ly.tao_fire("fire2.png")
+                    fire = xu_ly.tao_fire()
                     fire["rect"].x = ufo_vien_dan["rect"].x
                     fire["rect"].y = ufo_vien_dan["rect"].y
 
