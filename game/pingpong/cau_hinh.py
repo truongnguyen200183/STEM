@@ -1,0 +1,19 @@
+import pygame
+
+NAME = "PING PONG"
+
+SCREEN_WIDTH = 1200
+SCREEN_HEIGHT = 600
+
+BLACK = (0, 0, 0)
+WHITE = (255, 255, 255) #RGB
+GREY = (10, 10, 10)
+RED = (255, 0, 0)
+
+TT_WIDTH = 100
+TT_HEIGHT = 10
+
+B_WIDTH = 30
+B_HEIGHT = 30
+
+DO_KHO = 2
